@@ -1,0 +1,136 @@
+# 🌱 Afforestation Impact Dashboard
+
+An **interactive decision-support tool** for modeling the long-term carbon sequestration impact of afforestation projects.  
+
+Built with:
+- **Flask (Python)** → backend API  
+- **React + Tailwind + Recharts** → frontend dashboard  
+
+---
+
+## 🚀 Features
+- 📈 **CO₂ Sequestration Modeling** (linear & logistic growth models)  
+- 🎯 **Stakeholder Dashboards** (Corporate, NGO, Government, Public)  
+- 🔀 **Scenario Analysis** (site conditions: precipitation, temperature, soil, fire/drought risk)  
+- 📊 **Species Comparison** (side-by-side sequestration performance)  
+- 💰 **Cost–Benefit View** (ROI, carbon credits, sustainability metrics)  
+- 🎥 Ready for **video demo submission**  
+
+---
+
+## 📂 Project Structure
+afforestation-impact-dashboard/
+│── app.py # Flask backend
+│── requirements.txt # Backend dependencies
+│── afforestation_populated_110plus.csv # Dataset
+│── frontend/ # React frontend app
+│ ├── src/ # React source code
+│ ├── public/ # Static assets
+│ ├── package.json # Frontend dependencies
+│ └── tailwind.config.js
+
+
+
+
+---
+
+## 🛠️ Setup Instructions
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/madhumita070507/afforestation-impact-dashboard..git
+cd afforestation-impact-dashboard
+
+
+
+
+
+
+Run Backend (Flask)
+
+Make sure you have Python 3.9+ installed.
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+
+Start Flask API:
+
+python app.py
+
+
+👉 Runs at:  http://127.0.0.1:5000/
+
+
+
+
+
+Run Frontend (React)
+
+Open a new terminal and go inside frontend/:
+
+cd frontend
+
+
+Install dependencies:
+
+npm install
+
+
+Start React app:
+
+npm start
+
+
+👉 Runs at: http://localhost:3000
+
+Usage
+
+Open http://localhost:3000 in your browser.
+
+Explore the sidebar:
+
+CO₂ Sequestration (growth trajectories)
+
+Stakeholders (Corporate, NGO, Government, Public benefits)
+
+Comparison (multi-species performance)
+
+Scenario Analysis (environmental conditions)
+
+Cost–Benefit (ROI & credits)
+
+
+📊 Example Outputs
+
+Carbon sequestration over 20 years
+
+ROI curve for corporates
+
+Cars off-road equivalents for public
+
+Jobs created for NGOs per 1000 trees
+
+
+
+Impact
+
+This tool can support:
+
+Corporate CSR carbon offsetting
+
+Government policy briefs
+
+NGO sustainability reporting
+
+Campus sustainability projects
+
+
+
+
+
+
+
+
+
