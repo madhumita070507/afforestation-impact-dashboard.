@@ -1,0 +1,115 @@
+Species,Region,Forest_Type,DBH_cm,Height_m,Biomass_kg_per_tree,Root_Shoot_Ratio,Soil_Carbon_tC_per_ha,Carbon_t_per_tree,CO2_t_per_tree,CO2_10yr_t_per_tree,CO2_20yr_t_per_tree,Survival_Rate_20yr,Jobs_per_1000_trees,Cost_per_tree_USD,Carbon_Credit_USD_per_tCO2,Air_Pollution_Removal_kg_per_tree_per_year,Equiv_Cars_per_tree,Equiv_Households_per_tree
+Acacia auriculiformis,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Acacia catechu,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Acacia nilotica,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Acacia senegal,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Acer campestre,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Acer palmatum,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Aesculus indica,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Albizia lebbeck,Mixed/Default,Dry Forest Species,35,14,900,0.28,40,0.423,1.551,0.6592,1.3183,0.75,2.0,3.0,10.0,14,0.3372,0.2068
+Alnus nepalensis,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Annona squamosa,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Areca catechu,Mixed/Default,Agroforestry,20,10,600,0.2,40,0.282,1.034,0.3619,0.7238,0.8,2.2,1.5,10.0,14,0.2248,0.1379
+Artocarpus heterophyllus,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Azadirachta indica,Mixed/Default,Dry Forest Species,35,14,900,0.28,40,0.423,1.551,0.6592,1.3183,0.75,2.0,3.0,10.0,14,0.3372,0.2068
+Bambusa arundinacea,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Betula utilis,Mixed/Default,Urban Small,18,9,400,0.18,40,0.188,0.6893,0.2068,0.4136,0.78,2.0,3.0,10.0,10,0.1499,0.0919
+Bombax ceiba,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Bridelia retusa,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Calophyllum inophyllum,Mixed/Default,Coastal Saline,25,12,700,0.22,40,0.329,1.2063,0.4524,0.9047,0.7,2.0,1.5,10.0,14,0.2622,0.1608
+Casuarina equisetifolia,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Cedrela odorata,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Cedrus deodara,Mixed/Default,Conifer,50,30,2000,0.27,40,0.94,3.4467,1.6372,3.2743,0.8,2.0,3.0,10.0,14,0.7493,0.4596
+Celtis australis,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Cinnamomum verum,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Cocos nucifera,Mixed/Default,Agroforestry,20,10,600,0.2,40,0.282,1.034,0.3619,0.7238,0.8,2.2,1.5,10.0,14,0.2248,0.1379
+Dalbergia sissoo,Mixed/Default,Hardwood Mature,60,25,2500,0.3,55,1.175,4.3083,1.9387,3.8775,0.85,2.0,3.0,10.0,14,0.9366,0.5744
+Delonix regia,Mixed/Default,Dry Forest Species,35,14,900,0.28,40,0.423,1.551,0.6592,1.3183,0.75,2.0,3.0,10.0,14,0.3372,0.2068
+Dendrocalamus strictus,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Dipterocarpus spp,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Eucalyptus camaldulensis,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Eucalyptus grandis,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Elaeocarpus ganitrus,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Ficus religiosa,Mixed/Default,Urban Small,18,9,400,0.18,40,0.188,0.6893,0.2068,0.4136,0.78,2.0,3.0,10.0,10,0.1499,0.0919
+Ficus benghalensis,Mixed/Default,Urban Small,18,9,400,0.18,40,0.188,0.6893,0.2068,0.4136,0.78,2.0,3.0,10.0,10,0.1499,0.0919
+Fraxinus excelsior,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Garcinia mangostana,Mixed/Default,Agroforestry,20,10,600,0.2,40,0.282,1.034,0.3619,0.7238,0.8,2.2,1.5,10.0,14,0.2248,0.1379
+Grevillea robusta,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Gmelina arborea,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Hibiscus tiliaceus,Mixed/Default,Coastal Saline,25,12,700,0.22,40,0.329,1.2063,0.4524,0.9047,0.7,2.0,1.5,10.0,14,0.2622,0.1608
+Hopea odorata,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Juglans regia,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Khaya senegalensis,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Lagerstroemia parviflora,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Lagerstroemia speciosa,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Lantana camara,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Litchi chinensis,Mixed/Default,Agroforestry,20,10,600,0.2,40,0.282,1.034,0.3619,0.7238,0.8,2.2,1.5,10.0,14,0.2248,0.1379
+Litsea glutinosa,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Macaranga indica,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Mangifera indica,Mixed/Default,Hardwood Mature,60,25,2500,0.3,55,1.175,4.3083,1.9387,3.8775,0.85,2.0,3.0,10.0,14,0.9366,0.5744
+Melia azedarach,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Morus alba,Mixed/Default,Urban Small,18,9,400,0.18,40,0.188,0.6893,0.2068,0.4136,0.78,2.0,3.0,10.0,10,0.1499,0.0919
+Muntingia calabura,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Nerium oleander,Mixed/Default,Urban Small,18,9,400,0.18,40,0.188,0.6893,0.2068,0.4136,0.78,2.0,3.0,10.0,10,0.1499,0.0919
+Neolamarckia cadamba,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Nyctanthes arbor-tristis,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Olea europaea,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Parkinsonia aculeata,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Peltophorum pterocarpum,Mixed/Default,Coastal Saline,25,12,700,0.22,40,0.329,1.2063,0.4524,0.9047,0.7,2.0,1.5,10.0,14,0.2622,0.1608
+Pinus roxburghii,Mixed/Default,Conifer,50,30,2000,0.27,40,0.94,3.4467,1.6372,3.2743,0.8,2.0,3.0,10.0,14,0.7493,0.4596
+Pinus patula,Mixed/Default,Conifer,50,30,2000,0.27,40,0.94,3.4467,1.6372,3.2743,0.8,2.0,3.0,10.0,14,0.7493,0.4596
+Pithecellobium dulce,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Prunus persica,Mixed/Default,Urban Small,18,9,400,0.18,40,0.188,0.6893,0.2068,0.4136,0.78,2.0,3.0,10.0,10,0.1499,0.0919
+Pterocarpus marsupium,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Quercus leucotrichophora,Mixed/Default,Conifer,50,30,2000,0.27,40,0.94,3.4467,1.6372,3.2743,0.8,2.0,3.0,10.0,14,0.7493,0.4596
+Salix babylonica,Mixed/Default,Urban Small,18,9,400,0.18,40,0.188,0.6893,0.2068,0.4136,0.78,2.0,3.0,10.0,10,0.1499,0.0919
+Schleichera oleosa,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Shorea robusta,Mixed/Default,Hardwood Mature,60,25,2500,0.3,55,1.175,4.3083,1.9387,3.8775,0.85,2.0,3.0,10.0,14,0.9366,0.5744
+Spondias pinnata,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Swietenia macrophylla,Mixed/Default,Hardwood Mature,60,25,2500,0.3,55,1.175,4.3083,1.9387,3.8775,0.85,2.0,3.0,10.0,14,0.9366,0.5744
+Syzygium cumini,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Tectona grandis,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Terminalia arjuna,Mixed/Default,Hardwood Mature,60,25,2500,0.3,55,1.175,4.3083,1.9387,3.8775,0.85,2.0,3.0,10.0,14,0.9366,0.5744
+Terminalia bellirica,Mixed/Default,Hardwood Mature,60,25,2500,0.3,55,1.175,4.3083,1.9387,3.8775,0.85,2.0,3.0,10.0,14,0.9366,0.5744
+Terminalia chebula,Mixed/Default,Hardwood Mature,60,25,2500,0.3,55,1.175,4.3083,1.9387,3.8775,0.85,2.0,3.0,10.0,14,0.9366,0.5744
+Theobroma cacao,Mixed/Default,Agroforestry,20,10,600,0.2,40,0.282,1.034,0.3619,0.7238,0.8,2.2,1.5,10.0,14,0.2248,0.1379
+Toona ciliata,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Trichilia dregeana,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Trema orientalis,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Triadica sebifera,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Ulex europaeus,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Ulmus wallichiana,Mixed/Default,Urban Small,18,9,400,0.18,40,0.188,0.6893,0.2068,0.4136,0.78,2.0,3.0,10.0,10,0.1499,0.0919
+Vachellia karroo,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Vachellia nilotica,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Vitex negundo,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Wrightia tinctoria,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Xylia xylocarpa,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Ziziphus mauritiana,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Acacia mearnsii,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Erythrina variegata,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Populus ciliata,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Salix alba,Mixed/Default,Urban Small,18,9,400,0.18,40,0.188,0.6893,0.2068,0.4136,0.78,2.0,3.0,10.0,10,0.1499,0.0919
+Sequoia sempervirens,Mixed/Default,Conifer,50,30,2000,0.27,40,0.94,3.4467,1.6372,3.2743,0.8,2.0,3.0,10.0,14,0.7493,0.4596
+Picea abies,Mixed/Default,Conifer,50,30,2000,0.27,40,0.94,3.4467,1.6372,3.2743,0.8,2.0,3.0,10.0,14,0.7493,0.4596
+Larix decidua,Mixed/Default,Conifer,50,30,2000,0.27,40,0.94,3.4467,1.6372,3.2743,0.8,2.0,3.0,10.0,14,0.7493,0.4596
+Metasequoia glyptostroboides,Mixed/Default,Conifer,50,30,2000,0.27,40,0.94,3.4467,1.6372,3.2743,0.8,2.0,3.0,10.0,14,0.7493,0.4596
+Cercis siliquastrum,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Sorbus aucuparia,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Prunus serotina,Mixed/Default,Urban Small,18,9,400,0.18,40,0.188,0.6893,0.2068,0.4136,0.78,2.0,3.0,10.0,10,0.1499,0.0919
+Betula pendula,Mixed/Default,Urban Small,18,9,400,0.18,40,0.188,0.6893,0.2068,0.4136,0.78,2.0,3.0,10.0,10,0.1499,0.0919
+Platanus occidentalis,Mixed/Default,Urban Small,18,9,400,0.18,40,0.188,0.6893,0.2068,0.4136,0.78,2.0,3.0,10.0,10,0.1499,0.0919
+Carya illinoinensis,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Ilex paraguariensis,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Cupressus sempervirens,Mixed/Default,Conifer,50,30,2000,0.27,40,0.94,3.4467,1.6372,3.2743,0.8,2.0,3.0,10.0,14,0.7493,0.4596
+Pinus sylvestris,Mixed/Default,Conifer,50,30,2000,0.27,40,0.94,3.4467,1.6372,3.2743,0.8,2.0,3.0,10.0,14,0.7493,0.4596
+Araucaria heterophylla,Mixed/Default,Conifer,50,30,2000,0.27,40,0.94,3.4467,1.6372,3.2743,0.8,2.0,3.0,10.0,14,0.7493,0.4596
+Melaleuca quinquenervia,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Casimiroa edulis,Mixed/Default,Agroforestry,20,10,600,0.2,40,0.282,1.034,0.3619,0.7238,0.8,2.2,1.5,10.0,14,0.2248,0.1379
+Fremontodendron californicum,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Zelkova serrata,Mixed/Default,Urban Small,18,9,400,0.18,40,0.188,0.6893,0.2068,0.4136,0.78,2.0,3.0,10.0,10,0.1499,0.0919
+Ailanthus altissima,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Schinus molle,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Santalum album,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Pyrus communis,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757
+Prunus dulcis,Mixed/Default,Urban Small,18,9,400,0.18,40,0.188,0.6893,0.2068,0.4136,0.78,2.0,3.0,10.0,10,0.1499,0.0919
+Juglans nigra,Mixed/Default,Fast Growing Plantation,30,15,1200,0.25,40,0.564,2.068,1.034,2.068,0.8,2.5,2.0,10.0,14,0.4496,0.2757

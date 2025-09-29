@@ -1,0 +1,9 @@
+Field,Value,Source
+Carbon fraction (biomass→carbon),0.47,IPCC 2006 Guidelines; widely used default
+CO2 conversion factor (C→CO2),44/12,Stoichiometric conversion (IPCC)
+Root:Shoot ratios,Group defaults (0.18-0.30),IPCC 2006 Annex / FAO defaults
+Soil carbon stocks,40-55 tC/ha by group,FAO GSOCmap / OpenLandMap (default regional approximations)
+Survival rates,0.70-0.85 (20 yr),FAO afforestation case studies; local plantation reports
+Carbon credit price used,10 USD/tCO2 (default),World Bank Carbon Pricing Dashboard; Verra/Gold Standard ranges
+Air pollution removal,10-14 kg/tree/yr,i-Tree Eco model (USFS) and urban forestry literature
+Equivalence calculations,EPA GHG equivalencies (car ~4.6 tCO2/yr),US EPA Greenhouse Gas Equivalencies Calculator
